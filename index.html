@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Star Tapper ⭐</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HOME SCREEN
+    ========================== -->
+    <section id="homeScreen" class="screen active">
+
+        <div class="floating-star star-1">✦</div>
+        <div class="floating-star star-2">✧</div>
+        <div class="floating-star star-3">✦</div>
+        <div class="floating-star star-4">✧</div>
+
+        <div class="home-card">
+
+            <div class="logo-star">⭐</div>
+
+            <h1>STAR TAPPER</h1>
+
+            <p class="subtitle">
+                Tap the stars before they fall!
+            </p>
+
+            <button id="playButton" class="main-button">
+                PLAY ⭐
+            </button>
+
+            <p class="instructions">
+                You have 30 seconds.<br>
+                Tap as many stars as you can!
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- =========================
+         GAME SCREEN
+    ========================== -->
+    <section id="gameScreen" class="screen">
+
+        <!-- Top information -->
+        <header class="game-header">
+
+            <div class="game-title">
+                ⭐ STAR TAPPER
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-box">
+                    <span class="stat-label">SCORE</span>
+                    <span id="score">0</span>
+                </div>
+
+                <div class="stat-box timer-box">
+                    <span class="stat-label">TIME</span>
+                    <span id="time">30</span>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Stars will be created here by JavaScript -->
+        <main id="gameArea"></main>
+
+    </section>
+
+
+    <!-- =========================
+         GAME OVER SCREEN
+    ========================== -->
+    <section id="gameOverScreen" class="screen">
+
+        <div class="game-over-card">
+
+            <div class="game-over-star">🌟</div>
+
+            <h2>GAME OVER</h2>
+
+            <p class="final-score-label">
+                Your Score
+            </p>
+
+            <div id="finalScore" class="final-score">
+                0
+            </div>
+
+            <p id="scoreMessage" class="score-message">
+                Amazing!
+            </p>
+
+            <div class="button-group">
+
+                <button id="playAgainButton" class="main-button">
+                    PLAY AGAIN ⭐
+                </button>
+
+                <button id="homeButton" class="secondary-button">
+                    HOME 🏠
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
